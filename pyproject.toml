@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "natura3d-studio"
+version = "0.1.0"
+description = "A modular desktop 3D creation studio"
+requires-python = ">=3.11"
+dependencies = ["PySide6-Essentials>=6.7,<7", "numpy>=1.26,<3", "moderngl>=5.10,<6"]
+
+[project.scripts]
+natura3d = "natura3d.app:main"
+
+[tool.setuptools.packages.find]
+include = ["natura3d*"]
